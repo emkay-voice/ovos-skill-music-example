@@ -25,14 +25,14 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "Mm`t4y5Mtu]}^!2oDU*q",
+     "id": "$;`SeUGAB-ILaEcGM9I,",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "]b}qz^N3,+hu(!W13*qD",
+        "id": "b]l!T+*g#}.9N|@Y.+W#",
         "data": "{\"en-US\": \"hum a tune\", \"da-DK\": \"nyn en melodi\", \"de-DE\": \"summ eine melodie\", \"nl-NL\": \"neurie een liedje\", \"fr-FR\": \"fredonne un air\", \"es-ES\": \"tararea una melodía\", \"it-IT\": \"canticchia una melodia\", \"pt-BR\": \"cantarole uma melodia\", \"pt-PT\": \"trauteia uma melodia\", \"ca-ES\": \"taral·leja una melodia\", \"gl-ES\": \"cantaruxa unha melodía\", \"eu-ES\": \"txistukatu melodia bat\"}",
         "fields": {
          "TEXT": "hum a tune"
@@ -42,7 +42,7 @@
       "DO": {
        "block": {
         "type": "emkay_say",
-        "id": "Ps#Wv2|-y$GUqtatel}1",
+        "id": "o%$a`2*2Wnb4pncky]p1",
         "data": "{\"en-US\": \"Here is a little tune.\", \"da-DK\": \"Her er en lille melodi.\", \"de-DE\": \"Hier ist eine kleine Melodie.\", \"nl-NL\": \"Hier is een liedje.\", \"fr-FR\": \"Voici un petit air.\", \"es-ES\": \"Aquí tienes una pequeña melodía.\", \"it-IT\": \"Ecco una piccola melodia.\", \"pt-BR\": \"Aqui vai uma musiquinha.\", \"pt-PT\": \"Aqui vai uma pequena melodia.\", \"ca-ES\": \"Aquí tens una petita melodia.\", \"gl-ES\": \"Aquí tes unha pequena melodía.\", \"eu-ES\": \"Hona hemen melodia txiki bat.\"}",
         "fields": {
          "TEXT": "Here is a little tune."
@@ -50,7 +50,7 @@
         "next": {
          "block": {
           "type": "emkay_note",
-          "id": "|_:7-8DZSoiuISi0y5e$",
+          "id": "o-~%2EOk!{$9V6{m3WRE",
           "fields": {
            "NOTE": "60",
            "INSTR": "10"
@@ -59,7 +59,7 @@
            "SECS": {
             "block": {
              "type": "math_number",
-             "id": ":T,tx{yuYp:jD|P0L}3D",
+             "id": "%(2GyQs-JhR4zt(y9WYm",
              "fields": {
               "NUM": 0.4
              }
@@ -69,7 +69,7 @@
           "next": {
            "block": {
             "type": "emkay_note",
-            "id": "L=-SeHWBq7@BbZ0v?{;T",
+            "id": "N=[4N{sgydCQgfur(2Q}",
             "fields": {
              "NOTE": "60",
              "INSTR": "10"
@@ -78,7 +78,7 @@
              "SECS": {
               "block": {
                "type": "math_number",
-               "id": "to|i4-w+vw-1Y4yoEMCl",
+               "id": "_RzEh~TZ58}lweNM9lFy",
                "fields": {
                 "NUM": 0.4
                }
@@ -88,7 +88,7 @@
             "next": {
              "block": {
               "type": "emkay_note",
-              "id": "H4,5`+9dTi83O:S%^ccg",
+              "id": "2H-BiQhFso@P7+${GqX[",
               "fields": {
                "NOTE": "67",
                "INSTR": "10"
@@ -97,7 +97,7 @@
                "SECS": {
                 "block": {
                  "type": "math_number",
-                 "id": "Y67pyOH!a58B4yexeMYZ",
+                 "id": "_g]~+{fh(l[PA2XGfP_2",
                  "fields": {
                   "NUM": 0.4
                  }
@@ -107,7 +107,7 @@
               "next": {
                "block": {
                 "type": "emkay_note",
-                "id": "uq6qhV0is@oN6b5}%?S2",
+                "id": "!k@4~c7k*F5$LSia5*ed",
                 "fields": {
                  "NOTE": "67",
                  "INSTR": "10"
@@ -116,7 +116,7 @@
                  "SECS": {
                   "block": {
                    "type": "math_number",
-                   "id": "wHeScdUeJB;8=qFb2UtL",
+                   "id": "_nk:8aB)a%H[RUjb!e#P",
                    "fields": {
                     "NUM": 0.4
                    }
@@ -126,7 +126,7 @@
                 "next": {
                  "block": {
                   "type": "emkay_note",
-                  "id": "j/`*p[fnDJJd)D/ODO+q",
+                  "id": ".Mmh-mgVxc5`{T@ZX}`8",
                   "fields": {
                    "NOTE": "69",
                    "INSTR": "10"
@@ -135,7 +135,7 @@
                    "SECS": {
                     "block": {
                      "type": "math_number",
-                     "id": "s24stak:HLo%Mk2HWx1]",
+                     "id": "5}bcqa5bgX_aEmtJru#o",
                      "fields": {
                       "NUM": 0.4
                      }
@@ -145,7 +145,7 @@
                   "next": {
                    "block": {
                     "type": "emkay_note",
-                    "id": "X6,Uw{4^o9ti-^mbY.by",
+                    "id": "L=5q/B6.Er0^7mr?dxDT",
                     "fields": {
                      "NOTE": "69",
                      "INSTR": "10"
@@ -154,7 +154,7 @@
                      "SECS": {
                       "block": {
                        "type": "math_number",
-                       "id": "T]c2#kKWJsxB*%lLN%g8",
+                       "id": "o|u/C$oGwx,=^I6=Tr]J",
                        "fields": {
                         "NUM": 0.4
                        }
@@ -164,7 +164,7 @@
                     "next": {
                      "block": {
                       "type": "emkay_note",
-                      "id": "9QV(HBI9~pGjLvBsTurD",
+                      "id": "dk}PnUS+gY9jx_QVKBEu",
                       "fields": {
                        "NOTE": "67",
                        "INSTR": "10"
@@ -173,7 +173,7 @@
                        "SECS": {
                         "block": {
                          "type": "math_number",
-                         "id": "~vZ/ycbdX_{{)z2qeP0k",
+                         "id": "pbPI|)P1i2o:2`2=+:GW",
                          "fields": {
                           "NUM": 0.8
                          }
@@ -183,7 +183,7 @@
                       "next": {
                        "block": {
                         "type": "emkay_note",
-                        "id": "ul7fhWRIa$Z3D^xvD.pl",
+                        "id": "uOodpb}EfmDlt.0_xcnK",
                         "fields": {
                          "NOTE": "65",
                          "INSTR": "10"
@@ -192,7 +192,7 @@
                          "SECS": {
                           "block": {
                            "type": "math_number",
-                           "id": "6J.wi;c~PR2iN%Kel%=t",
+                           "id": ":SG$nL^y[dq3D-vc9N.b",
                            "fields": {
                             "NUM": 0.4
                            }
@@ -202,7 +202,7 @@
                         "next": {
                          "block": {
                           "type": "emkay_note",
-                          "id": "*)T-JB$6tzFqnQuZ[Lze",
+                          "id": "UvI(8%{Z.fHvYoo3ZM;#",
                           "fields": {
                            "NOTE": "65",
                            "INSTR": "10"
@@ -211,7 +211,7 @@
                            "SECS": {
                             "block": {
                              "type": "math_number",
-                             "id": "U4H]$;36A!N7dJ,.+6Vs",
+                             "id": "e,8O@@I0;1kt-qIL9~@i",
                              "fields": {
                               "NUM": 0.4
                              }
@@ -221,7 +221,7 @@
                           "next": {
                            "block": {
                             "type": "emkay_note",
-                            "id": "llk9wVVkK_]r=^5*?3jQ",
+                            "id": "|ou+9H`o)F]lMd0#k,M=",
                             "fields": {
                              "NOTE": "64",
                              "INSTR": "10"
@@ -230,7 +230,7 @@
                              "SECS": {
                               "block": {
                                "type": "math_number",
-                               "id": "y:{0rB=U(W%R)3}cAm57",
+                               "id": "FV.w2Ry=C=E%k;el`:?Y",
                                "fields": {
                                 "NUM": 0.4
                                }
@@ -240,7 +240,7 @@
                             "next": {
                              "block": {
                               "type": "emkay_note",
-                              "id": "dsOpz2wN1B2UTd`6KiRu",
+                              "id": "RncC(nbVwu4c4s8$O2GM",
                               "fields": {
                                "NOTE": "64",
                                "INSTR": "10"
@@ -249,7 +249,7 @@
                                "SECS": {
                                 "block": {
                                  "type": "math_number",
-                                 "id": "e-B|)hCEcukYEF]}J(09",
+                                 "id": "^4|;K-q9/1K,e]1owL@8",
                                  "fields": {
                                   "NUM": 0.4
                                  }
@@ -259,7 +259,7 @@
                               "next": {
                                "block": {
                                 "type": "emkay_note",
-                                "id": "RTW:Qty++J22++y%}_%T",
+                                "id": "(;=EL(|(th|vQb:UI?B2",
                                 "fields": {
                                  "NOTE": "62",
                                  "INSTR": "10"
@@ -268,7 +268,7 @@
                                  "SECS": {
                                   "block": {
                                    "type": "math_number",
-                                   "id": "oCOe-:5mT8Lc2Vg;0^!X",
+                                   "id": "g9V2f7B[e#mrI4-(PDXi",
                                    "fields": {
                                     "NUM": 0.4
                                    }
@@ -278,7 +278,7 @@
                                 "next": {
                                  "block": {
                                   "type": "emkay_note",
-                                  "id": "s5H7Pn?ujQVGX}2(Nvtf",
+                                  "id": "^4+dPM$i]ql]|TW{xo-9",
                                   "fields": {
                                    "NOTE": "62",
                                    "INSTR": "10"
@@ -287,7 +287,7 @@
                                    "SECS": {
                                     "block": {
                                      "type": "math_number",
-                                     "id": ":[[0(n%Z/^~K=@Q5~UFr",
+                                     "id": "RTrE}zId233.4riTYVvV",
                                      "fields": {
                                       "NUM": 0.4
                                      }
@@ -297,7 +297,7 @@
                                   "next": {
                                    "block": {
                                     "type": "emkay_note",
-                                    "id": "u22OGXM{D~v|h2jBG!(,",
+                                    "id": "`v[uOs7ru@M-HNdSj_jb",
                                     "fields": {
                                      "NOTE": "60",
                                      "INSTR": "10"
@@ -306,7 +306,7 @@
                                      "SECS": {
                                       "block": {
                                        "type": "math_number",
-                                       "id": "2TBH2x_8H~,HnH9.n,#.",
+                                       "id": "e@HDFhjSeF||fe80rW:)",
                                        "fields": {
                                         "NUM": 0.8
                                        }
@@ -347,14 +347,14 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "47ls[Znu@6RzjX/EP#Do",
+     "id": "RHU_6|P*uM?.Skp99q7]",
      "x": 460,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "}8i0*)WP=A~#63I0X[NC",
+        "id": "aLeDTACe#MJM^4C2:f`C",
         "data": "{\"en-US\": \"drum beat\", \"da-DK\": \"trommerytme\", \"de-DE\": \"trommelrhythmus\", \"nl-NL\": \"drumritme\", \"fr-FR\": \"rythme de batterie\", \"es-ES\": \"ritmo de batería\", \"it-IT\": \"ritmo di batteria\", \"pt-BR\": \"batida de bateria\", \"pt-PT\": \"ritmo de bateria\", \"ca-ES\": \"ritme de bateria\", \"gl-ES\": \"ritmo de batería\", \"eu-ES\": \"bateria erritmoa\"}",
         "fields": {
          "TEXT": "drum beat"
@@ -364,7 +364,7 @@
       "DO": {
        "block": {
         "type": "emkay_say",
-        "id": "$IEHu!@YX(-#d9BQoXwK",
+        "id": "m3EB0qw*fbczC*c`k0q?",
         "data": "{\"en-US\": \"Here comes a beat!\", \"da-DK\": \"Her kommer en rytme!\", \"de-DE\": \"Hier kommt ein Rhythmus!\", \"nl-NL\": \"Daar komt een ritme!\", \"fr-FR\": \"Voici un rythme !\", \"es-ES\": \"¡Ahí va un ritmo!\", \"it-IT\": \"Ecco un ritmo!\", \"pt-BR\": \"Lá vem uma batida!\", \"pt-PT\": \"Aí vem um ritmo!\", \"ca-ES\": \"Aquí va un ritme!\", \"gl-ES\": \"Aí vai un ritmo!\", \"eu-ES\": \"Hor dator erritmo bat!\"}",
         "fields": {
          "TEXT": "Here comes a beat!"
@@ -372,12 +372,12 @@
         "next": {
          "block": {
           "type": "controls_repeat_ext",
-          "id": "]29S*tO6@/(/xy_/z28/",
+          "id": "2]RnOA03Ziz_A@^56p+v",
           "inputs": {
            "TIMES": {
             "block": {
              "type": "math_number",
-             "id": "9;RE4@bl#2SqTx671vT{",
+             "id": "q`a,_uH?+TD|yASZ3H,g",
              "fields": {
               "NUM": 4
              }
@@ -386,28 +386,28 @@
            "DO": {
             "block": {
              "type": "emkay_drum",
-             "id": "{dPu2`zZv^q9rq7bokS?",
+             "id": "EA?b5A0.ppI@Ns5_Is]*",
              "fields": {
               "DRUM": "36"
              },
              "next": {
               "block": {
                "type": "emkay_drum",
-               "id": "KTXj()%J/~(0faW}KM6C",
+               "id": "c2RsVE=Yq{(kDv2cZWoR",
                "fields": {
                 "DRUM": "42"
                },
                "next": {
                 "block": {
                  "type": "emkay_drum",
-                 "id": "e4)`I~:@`HQ]Hp[zwe@.",
+                 "id": "(0+T-Bq!AL?6{ssY-Laq",
                  "fields": {
                   "DRUM": "38"
                  },
                  "next": {
                   "block": {
                    "type": "emkay_drum",
-                   "id": "D3eHwooeH|0)xyCoe4=0",
+                   "id": "|Zwz3P*cOs=YO?}SIXlk",
                    "fields": {
                     "DRUM": "42"
                    }
@@ -428,14 +428,14 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "L)VMKz[z,_V8Y%N_}xZ=",
+     "id": "i2P0;hKPSgejeJI+=m1H",
      "x": 460,
      "y": 260,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "$?~US7;_Aa1Y5[ND4^uh",
+        "id": "g(,FZf6qqI[!mN2rX@/d",
         "data": "{\"en-US\": \"cheer for me\", \"da-DK\": \"hep på mig\", \"de-DE\": \"feuer mich an\", \"nl-NL\": \"moedig me aan\", \"fr-FR\": \"encourage-moi\", \"es-ES\": \"anímame\", \"it-IT\": \"fai il tifo per me\", \"pt-BR\": \"torça por mim\", \"pt-PT\": \"torce por mim\", \"ca-ES\": \"anima'm\", \"gl-ES\": \"anímame\", \"eu-ES\": \"animatu nazazu\"}",
         "fields": {
          "TEXT": "cheer for me"
@@ -445,14 +445,14 @@
       "DO": {
        "block": {
         "type": "emkay_sound",
-        "id": "7[Lk!MEWPd8fD{`}0*gc",
+        "id": "yn?rUd0[$:PVvvD7UdQP",
         "fields": {
          "SOUND": "fanfare"
         },
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "jhIcBcwOMq5te*@X(|([",
+          "id": "fR+/!qP*}{G2$LW:gZyH",
           "data": "{\"en-US\": \"Hooray! Well done!\", \"da-DK\": \"Hurra! Godt gået!\", \"de-DE\": \"Hurra! Gut gemacht!\", \"nl-NL\": \"Hoera! Goed gedaan!\", \"fr-FR\": \"Hourra ! Bravo !\", \"es-ES\": \"¡Hurra! ¡Bien hecho!\", \"it-IT\": \"Evviva! Ben fatto!\", \"pt-BR\": \"Viva! Muito bem!\", \"pt-PT\": \"Viva! Muito bem!\", \"ca-ES\": \"Visca! Molt bé!\", \"gl-ES\": \"Viva! Moi ben!\", \"eu-ES\": \"Hurra! Oso ondo!\"}",
           "fields": {
            "TEXT": "Hooray! Well done!"
@@ -465,14 +465,14 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "JX2+BFY2l]}r=?bzsUOs",
+     "id": "#xa4fRY=_sKA_|Qqzv^k",
      "x": 900,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "q^2ZtEZ~xItbbG0Hf*@Y",
+        "id": "?MqZ.8S,zX*bDEjmTb0!",
         "data": "{\"en-US\": \"let's have a party\", \"da-DK\": \"lad os holde fest\", \"de-DE\": \"lass uns feiern\", \"nl-NL\": \"laten we feest vieren\", \"fr-FR\": \"faisons la fête\", \"es-ES\": \"hagamos una fiesta\", \"it-IT\": \"facciamo festa\", \"pt-BR\": \"vamos fazer uma festa\", \"pt-PT\": \"vamos fazer uma festa\", \"ca-ES\": \"fem festa\", \"gl-ES\": \"fagamos festa\", \"eu-ES\": \"egin dezagun jai\"}",
         "fields": {
          "TEXT": "let's have a party"
@@ -482,7 +482,7 @@
       "DO": {
        "block": {
         "type": "emkay_say",
-        "id": "Y5Usw]e;,+wid+zmj`z,",
+        "id": "dd$VD#Agre}*R)g/fQ}P",
         "data": "{\"en-US\": \"Party time!\", \"da-DK\": \"Fest!\", \"de-DE\": \"Party!\", \"nl-NL\": \"Feest!\", \"fr-FR\": \"C'est la fête !\", \"es-ES\": \"¡Fiesta!\", \"it-IT\": \"Festa!\", \"pt-BR\": \"Festa!\", \"pt-PT\": \"Festa!\", \"ca-ES\": \"Festa!\", \"gl-ES\": \"Festa!\", \"eu-ES\": \"Jaia!\"}",
         "fields": {
          "TEXT": "Party time!"
@@ -490,7 +490,7 @@
         "next": {
          "block": {
           "type": "emkay_jam",
-          "id": "!1=*,ziRzm5PsH=Jy7S+",
+          "id": "[1LT@{R2q4.XoDwA?I]^",
           "fields": {
            "JAM": ""
           }
@@ -502,14 +502,14 @@
     },
     {
      "type": "emkay_when_said",
-     "id": "A`g$3%t2o,AtU}$J*AyL",
+     "id": "0*SgXoUbPe,4uLx=KjGt",
      "x": 900,
      "y": 230,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "gr?eyrBJ6R~=XICWQllY",
+        "id": "$3.5@gmQs45pXPkN}MOJ",
         "data": "{\"en-US\": \"the party is over\", \"da-DK\": \"festen er slut\", \"de-DE\": \"die party ist vorbei\", \"nl-NL\": \"het feest is voorbij\", \"fr-FR\": \"la fête est finie\", \"es-ES\": \"se acabó la fiesta\", \"it-IT\": \"la festa è finita\", \"pt-BR\": \"a festa acabou\", \"pt-PT\": \"a festa acabou\", \"ca-ES\": \"la festa s'ha acabat\", \"gl-ES\": \"a festa acabou\", \"eu-ES\": \"jaia amaitu da\"}",
         "fields": {
          "TEXT": "the party is over"
@@ -519,11 +519,11 @@
       "DO": {
        "block": {
         "type": "emkay_stop_music",
-        "id": ".}T32Z!!,L(sA+?@E#|P",
+        "id": "4j/kes6SQZeP1FH5@n8M",
         "next": {
          "block": {
           "type": "emkay_say",
-          "id": "H)jonH`WI#~YC%8b43*T",
+          "id": "Y$hfk|SqLoxwuRt^:9@3",
           "data": "{\"en-US\": \"All right, quiet now.\", \"da-DK\": \"Okay, nu er der stille.\", \"de-DE\": \"Gut, jetzt ist Ruhe.\", \"nl-NL\": \"Goed, nu is het stil.\", \"fr-FR\": \"D'accord, silence.\", \"es-ES\": \"Vale, ahora silencio.\", \"it-IT\": \"Va bene, silenzio.\", \"pt-BR\": \"Tá bom, silêncio.\", \"pt-PT\": \"Está bem, silêncio.\", \"ca-ES\": \"D'acord, silenci.\", \"gl-ES\": \"Vale, silencio.\", \"eu-ES\": \"Ados, isilik orain.\"}",
           "fields": {
            "TEXT": "All right, quiet now."
