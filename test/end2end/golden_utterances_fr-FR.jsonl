@@ -1,0 +1,5 @@
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"fredonne un air","lang":"fr-FR","intent_label":"hum_a_tune.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"rythme de batterie","lang":"fr-FR","intent_label":"drum_beat.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"faisons la fête","lang":"fr-FR","intent_label":"let_s_have_a_party.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"la fête est finie","lang":"fr-FR","intent_label":"the_party_is_over.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"encourage-moi","lang":"fr-FR","intent_label":"cheer_for_me.intent"}

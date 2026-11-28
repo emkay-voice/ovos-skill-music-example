@@ -1,0 +1,5 @@
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"summ eine melodie","lang":"de-DE","intent_label":"hum_a_tune.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"trommelrhythmus","lang":"de-DE","intent_label":"drum_beat.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"lass uns feiern","lang":"de-DE","intent_label":"let_s_have_a_party.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"die party ist vorbei","lang":"de-DE","intent_label":"the_party_is_over.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"feuer mich an","lang":"de-DE","intent_label":"cheer_for_me.intent"}

@@ -1,0 +1,5 @@
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"cantarole uma melodia","lang":"pt-BR","intent_label":"hum_a_tune.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"batida de bateria","lang":"pt-BR","intent_label":"drum_beat.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"vamos fazer uma festa","lang":"pt-BR","intent_label":"let_s_have_a_party.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"a festa acabou","lang":"pt-BR","intent_label":"the_party_is_over.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"torça por mim","lang":"pt-BR","intent_label":"cheer_for_me.intent"}

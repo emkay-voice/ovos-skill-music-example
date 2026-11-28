@@ -1,0 +1,5 @@
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"hum a tune","lang":"en-US","intent_label":"hum_a_tune.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"drum beat","lang":"en-US","intent_label":"drum_beat.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"let's have a party","lang":"en-US","intent_label":"let_s_have_a_party.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"the party is over","lang":"en-US","intent_label":"the_party_is_over.intent"}
+{"skill_id":"ovos-skill-music-example.emkay-voice","utterance":"cheer for me","lang":"en-US","intent_label":"cheer_for_me.intent"}

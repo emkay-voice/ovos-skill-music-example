@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-music-example"
+version = "0.1.0"
+description = "A tune on a music box, a drum beat and a fanfare – notes, drums and sounds on Emkay's synth. Say “hum a tune”, “drum beat” or “cheer for me”. “Let's have a party” starts the jam band, and “the party is over” stops it."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "emkay", "emkay-blocks"]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+# how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
+[project.entry-points."opm.skill"]
+"ovos-skill-music-example.emkay-voice" = "ovos_skill_music_example:MusicSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_music_example"]
+
+[tool.setuptools.package-data]
+ovos_skill_music_example = ["locale/**/*"]
