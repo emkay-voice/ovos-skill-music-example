@@ -4,6 +4,17 @@ from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 
 
+def _face_expression(skill, name, seconds):
+    """An expression on Emkay's face for a moment – happy, laughing, a wink … (ovos.face.expression). Inside *Emkay does these expressions* it is one of the steps."""
+    from ovos_bus_client.message import Message
+    step = {"name": name, "seconds": max(0.3, min(30.0, float(seconds or 2)))}
+    building = getattr(skill, "_face_steps_building", None)
+    if building is not None:
+        building.append(step)
+    else:
+        skill.bus.emit(Message("ovos.face.expression", step))
+
+
 def _note(skill, note, seconds, instrument):
     """Play a note (60 is middle C) on an instrument, and wait while it sounds – on Emkay's synth (ovos-phal-plugin-midi)."""
     import time
@@ -68,6 +79,7 @@ class MusicSkill(OVOSSkill):
     @intent_handler("hum_a_tune.intent")
     def handle_hum_a_tune(self, message):
         self.speak_dialog("say_1")
+        _face_expression(self, "singing", 8)
         _note(self, 60, 0.4, 10)
         _note(self, 60, 0.4, 10)
         _note(self, 67, 0.4, 10)
@@ -95,14 +107,17 @@ class MusicSkill(OVOSSkill):
     @intent_handler("let_s_have_a_party.intent")
     def handle_let_s_have_a_party(self, message):
         self.speak_dialog("say_3")
+        _face_expression(self, "happy", 3)
         _jam(self, "")
 
     @intent_handler("the_party_is_over.intent")
     def handle_the_party_is_over(self, message):
         _stop_music(self)
+        _face_expression(self, "tired", 3)
         self.speak_dialog("say_4")
 
     @intent_handler("cheer_for_me.intent")
     def handle_cheer_for_me(self, message):
         _sound(self, "fanfare")
+        _face_expression(self, "laughing", 3)
         self.speak_dialog("say_5")
