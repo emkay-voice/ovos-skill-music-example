@@ -1,0 +1,22 @@
+# The bus messages this skill sends and hears – made by Emkay Blocks from the skill's blocks,
+# read by the Emkay technical manual (emkay.ai/technical-manual).
+# Format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  "ovos.face.expression":
+    when: "an expression on Emkay's face for a moment – happy, laughing, a wink … (ovos.face.expression). Inside *Emkay does these expressions* it is one of the steps"
+  "ovos.jamband.jams.list":
+    when: "the jam band (ovos-skill-jamband) plays a jam by its name – the nearest one – or one at random"
+    reply: "ovos.jamband.jams.list.response"
+  "ovos.jamband.jams.play":
+    when: "the jam band (ovos-skill-jamband) plays a jam by its name – the nearest one – or one at random"
+  "ovos.jamband.stop":
+    when: "stop the music: the jam band, a song, the synth's notes"
+  "ovos.midi.events":
+    when: "play a note (60 is middle C) on an instrument, and wait while it sounds – on Emkay's synth (ovos-phal-plugin-midi)"
+  "ovos.midi.stop":
+    when: "stop the music: the jam band, a song, the synth's notes"
+
+listens:
+  "ovos.jamband.jams.list.response":
+    does: "the answer to ovos.jamband.jams.list"
